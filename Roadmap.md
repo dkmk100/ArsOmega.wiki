@@ -2,7 +2,7 @@ This roadmap is up-to-date as of: **September 8, 2022**
 
 **needs to be done for 2.7 specifically:**
 * -fix chalk line double hit
-* -add non-transport modes to clay golem
+* -add non-transport modes to clay golem (patrol, combat, and guard, making combat default. the one RN could be called hunt or something)
 * -finish curse system
 * -add music disk to demon realm
 * -add music disks to loot somewhere
