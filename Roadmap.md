@@ -14,7 +14,7 @@ This roadmap is up-to-date as of: **September 8, 2022**
 
 _**plans after releasing 2.7:**_
 
-**Ars Botanica v0.1 (ars-botania crossover):**
+**Ars Botanica v0.1 (ars-botania crossover, separate mod):**
 * -make a generating flora that can take source from a jar using the dominion wand, just like a relay
 * -make a source generator that uses mana sent to it with mana spreaders
 * -make a tier 2 spell to work like floral fertilizer
