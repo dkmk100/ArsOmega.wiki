@@ -1,58 +1,53 @@
 This roadmap is up-to-date as of: September 8, 2022
 
 needs to be done for 2.7 specifically:
--fix chalk line double hit
--add non-transport modes to clay golem
--finish curse system
--add music disk to demon realm
--add music disks to loot somewhere
--fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
--basic mirror portal
--advanced evaporate and salt
--new potion relay model
--start on lore books
+* -fix chalk line double hit
+* -add non-transport modes to clay golem
+* -finish curse system
+* -add music disk to demon realm
+* -add music disks to loot somewhere
+* -fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
+* -basic mirror portal
+* -advanced evaporate and salt
+* -new potion relay model
+* -start on lore books
 
 plans after releasing 2.7:
 
 Ars Botanica v0.1 (ars-botania crossover):
--make a generating flora that can take source from a jar using the dominion wand, just like a relay
--make a source generator that uses mana sent to it with mana spreaders
--make a tier 2 spell to work like floral fertilizer
+* -make a generating flora that can take source from a jar using the dominion wand, just like a relay
+* -make a source generator that uses mana sent to it with mana spreaders
+* -make a tier 2 spell to work like floral fertilizer
 
-Ars Omega 2.8:
--crow familiar
--JEI support for sigils
--mirror portal shenanigans
--demon king boss rework
--demon realm polish
--orbit missile glyph
--blessed salt
--holy water
--proper lore books
--add lore books to loot
--move advanced info out of worn notebook to de-clutter it for beginners
--alchemical robes (look and act like witch clothing)
+**Ars Omega 2.8:**
+* -crow familiar
+* -JEI support for sigils
+* -mirror portal shenanigans
+* -demon king boss rework
+* -demon realm polish
+* -orbit missile glyph
+* -blessed salt
+* -holy water
+* -proper lore books
+* -add lore books to loot
+* -move advanced info out of worn notebook to de-clutter it for beginners
+* -alchemical robes (look and act like witch clothing)
 
-Ars Omega 2.9+:
--staff rework
--reflecting shield
--texture re-work
--chalk line bonus features (allies and drawing mana from player directly)
--new SFX
--something with filters
--cat familiar
+**Ars Omega 2.9+:**
+* -staff rework
+* -reflecting shield
+* -texture re-work
+* -chalk line bonus features (allies and drawing mana from player directly)
+* -new SFX
+* -something with filters
+* -cat familiar
 
-Vanilla Friendly Extras (new mod idea):
--portable jukebox
--will add more ideas here
-- (IDEAS GO HERE)
+**Other Stuff**
+* -hexcasting-ars crossover
+* -IE-ars crossover
 
-Other Stuff
--hexcasting-ars crossover
--IE-ars crossover
-
-Notes:
--might not make as much progress as I'd hope since I'm starting college
--might add some features earlier than lister
--will OFC fix any bugs I can as soon as possible
--at some point, I need to port to 1.19, which isn't in this roadmap since I haven't decided when to do that. Maybe after 2.8, and make the 2.9 plans into 3.9? So go 2.7 -> 2.8 -> 3.8 -> 3.9? not sure yet 
+**Notes:**
+* -might not make as much progress as I'd hope since I'm starting college
+* -might add some features earlier than lister
+* -will OFC fix any bugs I can as soon as possible
+* -at some point, I need to port to 1.19, which isn't in this roadmap since I haven't decided when to do that. Maybe after 2.8, and make the 2.9 plans into 3.9? So go 2.7 -> 2.8 -> 3.8 -> 3.9? not sure yet 
