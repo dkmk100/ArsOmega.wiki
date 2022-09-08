@@ -1,6 +1,6 @@
-This roadmap is up-to-date as of: September 8, 2022
+This roadmap is up-to-date as of: **September 8, 2022**
 
-needs to be done for 2.7 specifically:
+**needs to be done for 2.7 specifically:**
 * -fix chalk line double hit
 * -add non-transport modes to clay golem
 * -finish curse system
@@ -12,9 +12,9 @@ needs to be done for 2.7 specifically:
 * -new potion relay model
 * -start on lore books
 
-plans after releasing 2.7:
+_**plans after releasing 2.7:**_
 
-Ars Botanica v0.1 (ars-botania crossover):
+**Ars Botanica v0.1 (ars-botania crossover):**
 * -make a generating flora that can take source from a jar using the dominion wand, just like a relay
 * -make a source generator that uses mana sent to it with mana spreaders
 * -make a tier 2 spell to work like floral fertilizer
