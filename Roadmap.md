@@ -1,4 +1,4 @@
-This roadmap is up-to-date as of: **September 8, 2022**
+This roadmap is up-to-date as of: **September 13, 2022**
 
 **needs to be done for 2.7 specifically:**
 - [ ] fix chalk line double hit
