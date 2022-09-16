@@ -1,8 +1,8 @@
 This roadmap is up-to-date as of: **September 16, 2022**
 
 **Notes:**
-* -might not make as much progress as I'd hope since I'm starting college
-* -this is obviosuly not guaranteed, I might change up the order of thigns or decide not to add something. This is just a general estimate of what will go where.
+* -might not make as much progress as I'd hope since I'm starting college soon
+* -this is obviously not guaranteed, I might change up the order of things or decide not to add something. This is just a general estimate of what will go where.
 * -will OFC fix any bugs I can as soon as possible
 * -at some point, I need to port to 1.19, which isn't in this roadmap since I haven't decided when to do that. Maybe after 2.8, and make the 2.9 plans into 3.9? So go 2.7 -> 2.8 -> 3.8 -> 3.9? not sure yet 
 
@@ -10,7 +10,7 @@ This roadmap is up-to-date as of: **September 16, 2022**
 - [ ] fix chalk line double hit
 - [x] add non-transport modes to clay golem (patrol, combat, and guard, making combat default. the one RN could be called hunt or something)
 - [ ] finish curse system
-- [x] add music disk to demon realm
+- [x] add music disk to the demon realm
 - [x] add music disks to loot somewhere
 - [ ] fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
 - [ ] basic mirror portal
@@ -20,7 +20,7 @@ This roadmap is up-to-date as of: **September 16, 2022**
 
 _**plans after releasing 2.7:**_
 
-**Ars Botanica v0.1 (ars-botania crossover, separate mod):**
+**Ars Botanica v0.1 (ars - botania crossover, separate mod idea):**
 - [ ] make a generating flora that can take source from a jar using the dominion wand, just like a relay
 - [ ] make a source generator that uses mana sent to it with mana spreaders
 - [ ] make a tier 2 spell to work like floral fertilizer
@@ -48,6 +48,6 @@ _**plans after releasing 2.7:**_
 - [ ] something with filters
 - [ ] cat familiar
 
-**Other Related Project Ideas**
+**Other Related Project Ideas (obv might not make them, but wanted them written here somewhere)**
 - [ ] hexcasting-ars crossover
 - [ ] IE-ars crossover
