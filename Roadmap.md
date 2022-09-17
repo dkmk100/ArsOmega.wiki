@@ -39,10 +39,10 @@ _**plans after releasing 2.7:**_
 - [ ] move advanced info out of worn notebook to de-clutter it for beginners
 - [ ] alchemical robes (look like witch clothing and extend potion duration)
 
-**Ars Omega 2.9+:**
-- [ ] staff rework (fix all the misc dumb textures
+**Ars Omega 2.9+ (tentative ideas on what direction to take stuff):**
+- [ ] staff rework 
 - [ ] reflecting shield
-- [ ] texture re-work
+- [ ] texture re-work (fix all the misc dumb textures)
 - [ ] chalk line bonus features (allies and drawing mana from player directly)
 - [ ] new SFX
 - [ ] something with filters
