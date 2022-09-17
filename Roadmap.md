@@ -26,6 +26,7 @@ _**plans after releasing 2.7:**_
 - [ ] make a tier 2 spell to work like floral fertilizer
 
 **Ars Omega 2.8:**
+- [ ] add support for translation keys in various descriptions, and move text to lang file so that the mod can be translated
 - [ ] crow familiar
 - [ ] JEI support for sigils
 - [ ] mirror portal shenanigans
