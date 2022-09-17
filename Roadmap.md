@@ -47,6 +47,7 @@ _**plans after releasing 2.7:**_
 - [ ] new SFX
 - [ ] something with filters
 - [ ] cat familiar
+- [ ] VFX for vine grab and soulfire effects
 
 **Other Related Project Ideas (obv might not make them, but wanted them written here somewhere)**
 - [ ] hexcasting-ars crossover
