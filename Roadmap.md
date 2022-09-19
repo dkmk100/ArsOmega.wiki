@@ -1,4 +1,4 @@
-This roadmap is up-to-date as of: **September 16, 2022**
+This roadmap is up-to-date as of: **September 18, 2022**
 
 **Notes:**
 * -might not make as much progress as I'd hope since I'm starting college soon
@@ -7,16 +7,16 @@ This roadmap is up-to-date as of: **September 16, 2022**
 * -at some point, I need to port to 1.19, which isn't in this roadmap since I haven't decided when to do that. Maybe after 2.8, and make the 2.9 plans into 3.9? So go 2.7 -> 2.8 -> 3.8 -> 3.9? not sure yet 
 
 **needs to be done for 2.7 specifically:**
-- [ ] fix chalk line double hit
+- [x] fix chalk line double hit
 - [x] add non-transport modes to clay golem (patrol, combat, and guard, making combat default. the one RN could be called hunt or something)
 - [ ] finish curse system
 - [x] add music disk to the demon realm
 - [x] add music disks to loot somewhere
-- [ ] fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
-- [ ] basic mirror portal
-- [ ] advanced evaporate and salt
-- [ ] new potion relay model
-- [ ] start on lore books
+- [x] fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
+- [x] basic mirror portal
+- [x] advanced evaporate and salt
+- [x] new potion relay model
+- [x] start on lore books
 
 _**plans after releasing 2.7:**_
 
