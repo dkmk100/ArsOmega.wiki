@@ -25,7 +25,17 @@ _**plans after releasing 2.7:**_
 - [ ] make a source generator that uses mana sent to it with mana spreaders
 - [ ] make a tier 2 spell to work like floral fertilizer
 
-**Ars Omega 2.8:**
+**1.19 port, will be called 3.0**
+*this is more of a dev checklist so you can quickly get an idea of how close it is to being done, instead of asking repetitively*
+- [ ] start port
+- [ ] fix basic glyphs being outdated
+- [ ] fix complicated glyphs being outdated
+- [ ] fix other code being outdated
+- [ ] rebalance glyphs 
+- [ ] remove tier 4 armor
+- [ ] add some kind of armor upgrade for the new ars armors
+
+**Ars Omega 3.1:**
 - [ ] add support for translation keys in various descriptions, and move text to lang file so that the mod can be translated
 - [ ] crow familiar
 - [ ] JEI support for sigils
@@ -39,8 +49,9 @@ _**plans after releasing 2.7:**_
 - [ ] add lore books to loot
 - [ ] move advanced info out of worn notebook to de-clutter it for beginners
 - [ ] alchemical robes (look like witch clothing and extend potion duration)
+- [ ] empathy altar
 
-**Ars Omega 2.9+ (tentative ideas on what direction to take stuff):**
+**Ars Omega 3.2+ (tentative ideas on what direction to take stuff):**
 - [ ] staff rework 
 - [ ] reflecting shield
 - [ ] texture re-work (fix all the misc dumb textures)
