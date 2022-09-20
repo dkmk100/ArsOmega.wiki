@@ -1,4 +1,4 @@
-This roadmap is up-to-date as of: **September 18, 2022**
+This roadmap is up-to-date as of: **September 19, 2022**
 
 **Notes:**
 * -might not make as much progress as I'd hope since I'm starting college soon
