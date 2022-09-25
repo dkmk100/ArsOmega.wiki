@@ -1,10 +1,9 @@
-This roadmap is up-to-date as of: **September 19, 2022**
+This roadmap is up-to-date as of: **September 25, 2022**
 
 **Notes:**
-* -might not make as much progress as I'd hope since I'm starting college soon
+* -might not make as much progress as I'd hope since I'm going to college now
 * -this is obviously not guaranteed, I might change up the order of things or decide not to add something. This is just a general estimate of what will go where.
 * -will OFC fix any bugs I can as soon as possible
-* -at some point, I need to port to 1.19, which isn't in this roadmap since I haven't decided when to do that. Maybe after 2.8, and make the 2.9 plans into 3.9? So go 2.7 -> 2.8 -> 3.8 -> 3.9? not sure yet 
 
 **needs to be done for 2.7 specifically:**
 - [x] fix chalk line double hit
