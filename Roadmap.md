@@ -8,7 +8,7 @@ This roadmap is up-to-date as of: **September 25, 2022**
 **needs to be done for 2.7 specifically:**
 - [x] fix chalk line double hit
 - [x] add non-transport modes to clay golem (patrol, combat, and guard, making combat default. the one RN could be called hunt or something)
-- [ ] finish curse system
+- [x] finish curse system
 - [x] add music disk to the demon realm
 - [x] add music disks to loot somewhere
 - [x] fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
@@ -44,8 +44,8 @@ _**plans after releasing 2.7:**_
 - [ ] orbit missile glyph
 - [ ] blessed salt
 - [ ] holy water
-- [ ] proper lore books
-- [ ] add lore books to loot
+- [x] proper lore books
+- [x] add lore books to loot
 - [ ] move advanced info out of worn notebook to de-clutter it for beginners
 - [ ] alchemical robes (look like witch clothing and extend potion duration)
 - [ ] empathy altar
