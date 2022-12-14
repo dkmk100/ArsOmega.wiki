@@ -9,19 +9,24 @@ This roadmap is up-to-date as of: **December 14, 2022**
 
 
 **Ars Industria, another addon idea I had**
+
 IE compat:
 - [x] add spell bullets
 - [ ] add recipe for spell bullets
 - [ ] add recipe to inscribe spell bullets
+
 Omega crossover compat:
 - [ ] add advanced spell bullet for Omega-IE
+
 Valkyrian Skies compat:
 - [ ] fix misc glyphs not working right
 - [ ] make turrets not hit themselves because of ships turning
+
 Botania compat
 - [ ] make a generating flora that can take source from a jar using the dominion wand, just like a relay
 - [ ] make a source generator that uses mana sent to it with mana spreaders
 - [ ] make a tier 2 spell to work like floral fertilizer
+
 Computercraft compat:
 - [ ] add turret turtle
 
