@@ -1,28 +1,29 @@
-This roadmap is up-to-date as of: **September 25, 2022**
+This roadmap is up-to-date as of: **December 14, 2022**
 
 **Notes:**
 * -might not make as much progress as I'd hope since I'm going to college now
 * -this is obviously not guaranteed, I might change up the order of things or decide not to add something. This is just a general estimate of what will go where.
 * -will OFC fix any bugs I can as soon as possible
 
-**needs to be done for 2.7 specifically:**
-- [x] fix chalk line double hit
-- [x] add non-transport modes to clay golem (patrol, combat, and guard, making combat default. the one RN could be called hunt or something)
-- [x] finish curse system
-- [x] add music disk to the demon realm
-- [x] add music disks to loot somewhere
-- [x] fix the wizard tower to at least fix the traps, spawner, and loot, even if not the position
-- [x] basic mirror portal
-- [x] advanced evaporate and salt
-- [x] new potion relay model
-- [x] start on lore books
+2.7 is out! N
 
-_**plans after releasing 2.7:**_
 
-**Ars Botanica v0.1 (ars - botania crossover, separate mod idea):**
+**Ars Industria, another addon idea I had**
+IE compat:
+- [x] add spell bullets for
+- [ ] add recipe for spell bullets
+- [ ] add recipe to inscribe spell bullets
+Omega crossover compat:
+- [ ] add advanced spell bullet for Omega-IE
+Valkyrian Skies compat:
+- [ ] fix misc glyphs not working right
+- [ ] make turrets not hit themselves because of ships turning
+Botania compat
 - [ ] make a generating flora that can take source from a jar using the dominion wand, just like a relay
 - [ ] make a source generator that uses mana sent to it with mana spreaders
 - [ ] make a tier 2 spell to work like floral fertilizer
+Computercraft compat:
+- [ ] add turret turtle
 
 **1.19 port, will be called 3.0**
 *this is more of a dev checklist so you can quickly get an idea of how close it is to being done, instead of asking repetitively*
