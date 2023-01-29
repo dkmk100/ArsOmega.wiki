@@ -25,9 +25,7 @@ This roadmap is up-to-date as of: **January 29, 2023**
 - [ ] add support for translation keys in various descriptions, and move text to lang file so that the mod can be translated
 - [ ] crow familiar
 - [ ] JEI support for sigils
-- [ ] mirror portal shenanigans
 - [ ] demon king boss rework
-- [ ] demon realm polish
 - [ ] orbit missile glyph
 - [ ] blessed salt
 - [ ] holy water
@@ -43,7 +41,3 @@ This roadmap is up-to-date as of: **January 29, 2023**
 - [ ] something with filters
 - [ ] cat familiar
 - [ ] VFX for vine grab and soulfire effects
-
-**Other Related Project Ideas (obv might not make them, but wanted them written here somewhere)**
-- [ ] hexcasting-ars crossover
-- [ ] IE-ars crossover
