@@ -1,4 +1,4 @@
-This roadmap is up-to-date as of: **January 4, 2023**
+This roadmap is up-to-date as of: **January 29, 2023**
 
 **Notes:**
 * -might not make as much progress as I'd hope since I'm going to college now
@@ -13,11 +13,11 @@ This roadmap is up-to-date as of: **January 4, 2023**
 *this is more of a dev checklist so you can quickly get an idea of how close it is to being done, instead of asking repetitively*
 - [x] start port
 - [x] fix basic glyphs being outdated
-- [ ] fix glyph visuals
-- [ ] fix demon realm
-- [ ] fix complicated glyphs being outdated
+- [x] fix glyph visuals
+- [x] fix demon realm
+- [x] fix complicated glyphs being outdated
 - [ ] fix other code being outdated
-- [ ] rebalance glyphs 
+- [x] rebalance glyphs 
 - [x] remove tier 4 armor
 - [ ] add some kind of armor upgrade for the new ars armors
 
